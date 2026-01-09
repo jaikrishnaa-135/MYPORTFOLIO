@@ -460,6 +460,7 @@ footer {
     .hero-profile-img {
         position: relative;
         width: 250px;
+        height: 250px;
         right: auto;
         top: auto;
         transform: none;
@@ -469,5 +470,65 @@ footer {
 
     .site-header {
         padding: 1.5rem 2rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .site-header {
+        padding: 1rem 1.5rem;
+    }
+
+    .logo .name {
+        font-size: 1rem;
+    }
+
+    nav a {
+        margin-left: 1rem;
+        font-size: 0.85rem;
+    }
+
+    .hero {
+        padding: 6rem 1.5rem 2rem;
+    }
+
+    .hero-title {
+        font-size: 12vw;
+        margin-bottom: 2rem;
+    }
+
+    .hero-sub {
+        font-size: 0.95rem;
+    }
+
+    .cta-link {
+        width: 100%;
+        text-align: center;
+        padding-bottom: 0.5rem;
+    }
+
+    .sticker-grid {
+        padding: 3rem 1rem;
+    }
+
+    .sticker {
+        padding: 2rem 1.5rem;
+        width: 100%;
+    }
+
+    .sticker h3 {
+        font-size: 1.4rem;
+    }
+
+    footer {
+        padding: 3rem 1.5rem 2rem;
+    }
+
+    .contact-details {
+        gap: 2rem;
+    }
+
+    .contact-col strong {
+        width: auto;
+        margin-right: 0.5rem;
     }
 }
